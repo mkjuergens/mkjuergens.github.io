@@ -52,8 +52,10 @@ params:
     profileMode:
           enabled: true
           title: Mira Jürgens
-          subtitle: "I am a PhD candidate at Ghent University, Belgium. My research focuses on how to quantify and represent uncertainty in machine learning, as well as how to develop actionable decision from it.
-            I am particularly interested in the proper evaluation of uncertainty representations as well as the application of uncertainty-aware prediction pipelines to real-world problems."
+          subtitle: |-
+            I defended my PhD at Ghent University on 25 November 2026! 🎓 [Slides](talks/slides/presentation_defense_Mira_Juergens.pdf)<br><br>
+            My research focuses on how to quantify and represent uncertainty in machine learning and how to use it to guide decisions.
+            I am particularly interested in evaluating uncertainty representations and applying uncertainty-aware prediction pipelines to real-world problems.
           imageUrl: "mira7.jpg"
           imageWidth: 160
           imageHeight: 160

@@ -5,6 +5,7 @@ description: "Talks by Mira Juergens."
 
 ##### 2026
 
++ *Trustworthy Uncertainty Estimation in Machine Learning: Representation, Evaluation and Decision-Making.* PhD defense, Ghent University, Ghent, Belgium, 25 November 2026. [Slides](slides/presentation_defense_Mira_Juergens.pdf)
 + *Bregman Divergences, Bregman Information and the Generalised Bias–Variance Decomposition.* Statistic's discussion group, Ghent, Belgium, May 2026. 
 [Slides](slides/Presentation_Statistics_discussion_group_2026.pdf)
 + *Selective prediction for molecular structure retrieval from mass spectra.* Workshop on Uncertainty in Machine Learning (WUML), Tartu, Estonia, February 2026. [Slides](slides/Presentation_WUML_2026.pdf)

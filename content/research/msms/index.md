@@ -1,24 +1,25 @@
 ---
-title: "When can you trust the annotation? Selective Prediction for Molecular Structure Retrieval from MS/MS Spectra"
+title: "When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra"
 date: 2026-04-01
+dateFormat: "2006"
 tags: ["uncertainty quantification", "computational chemistry", "selective prediction", "mass spectrometry"]
-author: ["Mira Jürgens", "Gaetan De Waele", "Morteza Rakshnaninejad", "Willem Waegeman"]
-venue: Under review
+author: ["Mira Jürgens", "Gaetan De Waele", "Morteza Rakhshaninejad", "Willem Waegeman"]
+venue: Journal of Cheminformatics (accepted)
 description: "We propose a selective prediction framework for the task of molecular structure retrieval via molecular fingerprint prediction from mass spectra."
-summary: "We propose a selective prediction framework for the task of molecular structure retrieval via molecular fingerprint prediction from mass spectra.."
+summary: "We propose a selective prediction framework for the task of molecular structure retrieval via molecular fingerprint prediction from mass spectra."
 cover:
     image: "figure_1_metabolomics.png"
     alt: "Uncertainty-aware molecular retrieval"
     relative: true
 editPost:
-    URL: "YOUR_PAPER_URL"
-    Text: "Under review"
+    URL: "https://arxiv.org/abs/2603.10950"
+    Text: "arXiv"
 
 ---
 
 ##### Download
 
-+ [Paper]((https://arxiv.org/pdf/2603.10950))
++ [Preprint (PDF)](https://arxiv.org/pdf/2603.10950)
 + [Code](https://github.com/mkjuergens/selective-msms)
 
 ---
@@ -37,13 +38,14 @@ Machine learning methods for identifying molecular structures from tandem mass s
 
 ##### Citation
 
-Mira Jürgens, Gaetan De Waele, Morteza Rakhshaninejad and Willem Waegeman. "When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra". Under review.
+Mira Jürgens, Gaetan De Waele, Morteza Rakhshaninejad and Willem Waegeman. "When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra." Accepted for publication in the *Journal of Cheminformatics*.
 
 ```BibTeX
 @article{jurgens2026should,
   title={When should we trust the annotation? Selective prediction for molecular structure retrieval from mass spectra},
   author={J{\"u}rgens, Mira and De Waele, Gaetan and Rakhshaninejad, Morteza and Waegeman, Willem},
   journal={arXiv preprint arXiv:2603.10950},
+  note={Accepted for publication in the Journal of Cheminformatics},
   year={2026}
 }
 ```
